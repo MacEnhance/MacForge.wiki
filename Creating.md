@@ -1,4 +1,4 @@
-## Creating a plugin
+## Creating a bundle
 
 - Download and install `MacForge`
 - Open `MacForge`
