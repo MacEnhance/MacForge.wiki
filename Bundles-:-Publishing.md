@@ -1,4 +1,4 @@
-## Publishing a plugin
+## Publishing a bundle
 
 - Head over to the [MacForge plugin repository](https://github.com/w0lfschild/macplugins)
 - [Fork](https://github.com/w0lfschild/macplugins/fork) the project
