@@ -10,4 +10,6 @@
 - Add your code
 - You can find header dumps of most Apple Applications [HERE](https://github.com/w0lfschild/macOS_headers)
 - Build your code
-- Open your plugin with `MacForge`
+- Open your plugin with `MacForge` to load it
+- Test it!
+- [Publish it!](https://github.com/w0lfschild/MacForge/wiki/Bundles-:-Publishing)
