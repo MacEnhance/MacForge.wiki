@@ -1,4 +1,4 @@
-Welcome to the MacForge wiki!
+## Welcome to the MacForge wiki!
 
   * [Home](https://github.com/w0lfschild/MacForge/wiki/Home)
   * [Installation](https://github.com/w0lfschild/MacForge/wiki/Installation)
