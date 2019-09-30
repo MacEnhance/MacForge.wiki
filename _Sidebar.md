@@ -2,7 +2,7 @@
   * [Installation](https://github.com/w0lfschild/MacForge/wiki/Installation)
     * [Uninstallation](https://github.com/w0lfschild/MacForge/wiki/Uninstallation)
   * [Features](https://github.com/w0lfschild/MacForge/wiki/Features)
-  * [Bundles](https://github.com/w0lfschild/MacForge/wiki/Bundles)
+  * [Developer](https://github.com/w0lfschild/MacForge/wiki/Bundles)
     * [Creating](https://github.com/w0lfschild/MacForge/wiki/Bundles-:-Creating)
     * [Publishing](https://github.com/w0lfschild/MacForge/wiki/Bundles-:-Publishing)
     * [Selling](https://github.com/w0lfschild/MacForge/wiki/Bundles-:-Selling)
