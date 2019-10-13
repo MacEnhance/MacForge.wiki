@@ -6,4 +6,4 @@ The format is as follows:
 
 Example:
 
-[https://www.macenhance.com/macforge?macforge://github.com/w0lfschild/myRepo/raw/master/featuredRepo/org.w0lf.cleanHUD](https://www.macenhance.com/macforge?macforge://github.com/w0lfschild/myRepo/raw/master/featuredRepo/org.w0lf.cleanHUD)
+[https://www.macenhance.com/mflink?macforge://github.com/w0lfschild/myRepo/raw/master/myPaidRepo/org.w0lf.cleanHUDD](https://www.macenhance.com/mflink?macforge://github.com/w0lfschild/myRepo/raw/master/myPaidRepo/org.w0lf.cleanHUD)
