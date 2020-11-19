@@ -1,7 +1,8 @@
 ## Welcome to the MacForge wiki!
 
   * [Home](https://github.com/w0lfschild/MacForge/wiki/Home)
-  * [Installation](https://github.com/w0lfschild/MacForge/wiki/Installation)
+  * [Setup](https://github.com/w0lfschild/MacForge/wiki/Setup)
+    * [Installation](https://github.com/w0lfschild/MacForge/wiki/Installation)
     * [Uninstallation](https://github.com/w0lfschild/MacForge/wiki/Uninstallation)
   * [Features](https://github.com/w0lfschild/MacForge/wiki/Features)
   * [Developer](https://github.com/w0lfschild/MacForge/wiki/Developer)
